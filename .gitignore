@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+output/
+*.pt
+*.bin
+kosmos2_5/
